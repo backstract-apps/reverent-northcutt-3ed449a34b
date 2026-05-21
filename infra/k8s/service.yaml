@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: reverent-northcutt-3ed449a34b-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: reverent-northcutt-3ed449a34b
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
